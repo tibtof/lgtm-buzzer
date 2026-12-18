@@ -20,7 +20,7 @@
     "monadyssey": "2.0.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "jsdom": "^31.3.0",
     "vite": "^8.4.4",
     "wxt": "^0.21.5"
