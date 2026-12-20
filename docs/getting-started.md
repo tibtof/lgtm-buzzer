@@ -11,8 +11,8 @@ approval behind a diff-generated quiz.
 
 | Requirement | Minimum version | Notes |
 |---|---|---|
-| Node.js | 20 | `node --version` to check |
-| npm | ships with Node 20 | used for workspaces |
+| Node.js | 22 | `node --version` to check |
+| npm | ships with Node 22 | used for workspaces |
 | Chrome | any recent stable | Developer mode required |
 | `claude` CLI | any | [Anthropic install docs](https://docs.anthropic.com/en/docs/claude-code/getting-started) |
 | GitHub PAT | — | [GitHub PAT docs](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) |
